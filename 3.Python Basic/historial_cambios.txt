@@ -1,0 +1,17 @@
+commit f7afd09b6cca26302292b7f1ccf7b88da1782fe8 (HEAD -> ejercicios-anteriores, origin/ejercicios-anteriores)
+Author: ark27 <danielvq89@gmail.com>
+Date:   Tue Dec 8 14:23:24 2026 -0600
+
+    Improvement on Ejercicio extra JSON 2
+
+Explanation: Optional feedback was received for "Ejercicio extra JSON 2" so, it was implemented to practice while checking lesson: "Tu primer PR en GitHub"
+
+
+
+commit e07c3fe5c85d604d6329428f1306823458d5e32c
+Author: ark27 <danielvq89@gmail.com>
+Date:   Mon Dec 7 22:26:40 2026 -0600
+
+    uploading first exercises of lyfter course
+
+Explanation: first repository created on lesson: "Tu primer PR en GitHub"
