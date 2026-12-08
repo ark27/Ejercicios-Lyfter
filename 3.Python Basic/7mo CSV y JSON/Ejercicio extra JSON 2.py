@@ -36,9 +36,12 @@ def main ():
     except OSError as error:
         print(f"Error al acceder al archivo: {error}")
     else:
-        print("Los pokemon que existen de ese tipo son: ")
-        for name in type_list:
-            print (name)
+        if type_list == []:
+            print("No hay pokemones de ese tipo.")
+        else:
+            print("Los pokemon que existen de ese tipo son: ")
+            for name in type_list:
+                print (name)
 
 if __name__ == "__main__":
     main()
