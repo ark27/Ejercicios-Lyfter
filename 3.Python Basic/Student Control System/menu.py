@@ -1,5 +1,5 @@
-import scs_actions as actions
-import scs_data as data
+import actions
+import data
 import csv
 
 def show_menu():

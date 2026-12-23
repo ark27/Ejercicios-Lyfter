@@ -58,7 +58,7 @@ def ask_grade(subject):
             return subject_grade
 
 
-def validate_duplicate_student(student_name,classroom, students): #se puede alimentar en menu cuando se haya completado el ask_name y ask_classroom
+def validate_duplicate_student(student_name,classroom, students):
     for student in students:
         if student.get("Name").lower() == student_name.lower() and student.get("Classroom") == classroom:
             raise ValueError ("This student already exists, add a different one")
@@ -156,7 +156,7 @@ def get_total_average(list_average, key_average):
     return total_average
 
 
-def search_by_name (student_name, students): #esta se puede alimentar de ask_name
+def search_by_name (student_name, students):
     matching_students = []
     for student in students:
         if student.get("Name").lower() == student_name.lower():
